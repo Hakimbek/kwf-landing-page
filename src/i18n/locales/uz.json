@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "quote": "Narx so'rash"
+  },
+  "hero": {
+    "badge": "2025 yildan ishonchli ishlab chiqaruvchi",
+    "title_before": "Muhim Narsalarni",
+    "title_highlight": "Himoya",
+    "title_after": "Qiluvchi Qadoqlash",
+    "description": "Karton Works Factory korxonalar uchun yuqori mustahkamlikdagi gofro qutular va maxsus qadoqlar ishlab chiqaradi. Urgench, Xorazm shahrida joylashgan. Buyurtma asosida tayyorlanadi. O'z vaqtida yetkazib beriladi.",
+    "cta_primary": "Narx so'rash",
+    "cta_secondary": "Mahsulotlarni ko'rish",
+    "stats": {
+      "leadtime_value": "5–7",
+      "leadtime_label": "Ishlab chiqarish muddati",
+      "clients_value": "500+",
+      "clients_label": "Xizmat ko'rsatilgan mijozlar",
+      "boxes_value": "10M+",
+      "boxes_label": "Ishlab chiqarilgan qutular"
+    }
+  },
+  "products": {
+    "label": "Nima ishlab chiqaramiz",
+    "title": "Mahsulotlar assortimenti",
+    "subtitle": "Oddiy yuk tashish qutilaridan tortib, to‘liq individual dizayndagi printli qadoqlargacha — biz har bir mahsulotni barqaror sifat bilan ishlab chiqaramiz.",
+    "cta": "Individual narx so'rash",
+    "items": [
+      {
+        "name": "Oddiy quti (RSC)",
+        "description": "Yuk tashish va saqlash uchun soha standarti. Bir xil o‘lchamdagi klapanlar markazda birlashib, materialdan samarali foydalanishni va shtabellashda (ustma-ust terishda) maksimal mustahkamlikni ta’minlaydi.",
+        "tags": ["Jo'natish", "Saqlash", "Standart"]
+      },
+      {
+        "name": "Nostandart qutular",
+        "description": "Sizning talabingiz bo‘yicha ish.ch. qutilar. Chakana savdo qadoqlari, vstavkalar uchun yoki oddiy qutilar bilan yasash imkonsiz bo‘lgan nostandart shakllar uchun ideal tanlov.",
+        "tags": ["Maxsus shakl", "Chakana", "Brendlash"]
+      },
+      {
+        "name": "Ikki qavatli og'ir yuklar uchun quti",
+        "description": "Uch qavatli layner (tekis qog‘oz) orasidagi ikki qavatli gofirlangan flyuting siqilishga nisbatan yuksak chidamlilikni ta’minlaydi. Og‘ir yuklar, maishiy texnika va sanoat tovarlari uchun ideal tanlov.",
+        "tags": ["Og'ir yuklar", "Sanoat", "Eksport"]
+      },
+      {
+        "name": "Teleskopik qutular",
+        "description": "Asos qismiga kiyiladigan alohida qopqoqli, ikki qismli dizayn. Chuqurligini sozlash imkoniyati mavjud. Tasviriy san’at asarlari, yassi buyumlar va balandligi turlicha bo‘lgan mahsulotlar uchun juda mos keladi.",
+        "tags": ["Sozlanadi", "Qopqoq va asos", "San'at asarlari"]
+      },
+      {
+        "name": "Bo'limchali qutular",
+        "description": "Ichki bo'limlar buyumlarni alohida ushlab, bir-biridan himoya qiladi. Shishalar, shisha buyumlar, elektronika va mo'rt jo'natmalar uchun ideal.",
+        "tags": ["Mo'rt buyumlar", "Shisha", "Elektronika"]
+      },
+      {
+        "name": "Individual printli qutular",
+        "description": "To'liq rangli fleksografik yoki offset print to'g'ridan-to'g'ri gofroqartonga tushuriladi. Qutingizni logotiplar, mahsulot rasmlari va marketing xabarlari bilan brendlash elementiga aylantiring.",
+        "tags": ["Brendlash", "To'liq rang", "Marketing"]
+      }
+    ]
+  },
+  "about": {
+    "label": "Biz haqimizda",
+    "title": "Ishonchli Gofro Quti Hamkoringiz",
+    "p1": "<b>Karton Works Factory</b> — Urgench, Xorazm shahrida joylashgan gofro qadoqlash ishlab chiqaruvchisi. Biz O'zbekiston bo'ylab korxonalarga sizning talablaringizga muvofiq tayyorlangan yuqori sifatli gofro qutularni yetkazib beramiz.",
+    "p2": "Gofrolash liniyalarimiz B va D flutlari, shuningdek BD ikki qavatli kartonida ishlaydi. N-flut ishlab chiqarish tez orada boshlanadi. Har bir buyurtma ishlab chiqarishdan oldin qadoqlash muhandislarimiz tomonidan ko'rib chiqiladi.",
+    "cta": "Jamoa bilan bog'lanish",
+    "values": [
+      {
+        "title": "Sertifikatlangan sifat",
+        "description": "Har bir partiya aniq mustahkamlik va o'lcham talablariga javob berishini kafolatlamiz."
+      },
+      {
+        "title": "To'liq moslashtirish",
+        "description": "Har qanday o'lcham, qalinliq yoki flut turi. Sizning chizmalaringiz yoki namunangizga ko'ra ishlab chiqaramiz."
+      },
+      {
+        "title": "Ekologik toza materiallar",
+        "description": "Biz qayta ishlangan qog'ozidan foydalanamiz, ishlab chiqarishimizni davriy va atrof-muhitga mas'uliyatli saqlaymiz."
+      },
+      {
+        "title": "Tez yetkazib berish",
+        "description": "Standart buyurtmalar 5–7 ish kunida bajariladi."
+      }
+    ],
+    "flutes": [
+      { "type": "B-Flut", "use": "Chakana va engil qadoqlash" },
+      { "type": "D-Flut", "use": "Umumiy jo'natish va saqlash" },
+      { "type": "BD Ikki qavat", "use": "Og'ir yuklar va eksport" },
+      { "type": "N-Flut", "use": "Tez kunda" }
+    ]
+  },
+  "contact": {
+    "label": "Biz bilan bog'laning",
+    "title": "Bepul narx so'rash",
+    "subtitle": "Qadoqlash ehtiyojlaringiz haqida aytib bering, biz bir ish kuni ichida siz bilan bog'lanamiz.",
+    "info": {
+      "phone_label": "Telefon",
+      "email_label": "Elektron pochta",
+      "address_label": "Manzil",
+      "hours_label": "Ish vaqti",
+      "hours_value": "Du – Sha, 9:00 – 18:00"
+    },
+    "min_order": {
+      "title": "Minimal buyurtma",
+      "text": "Minimal buyurtma — yaqin viloyatlar uchun (masalan, Buxoro) <b>2 000 quti</b>, boshqa viloyatlar uchun <b>5 000 quti</b>."
+    },
+    "form": {
+      "name_label": "To'liq ism *",
+      "name_placeholder": "Akbar Toshmatov",
+      "company_label": "Kompaniya",
+      "company_placeholder": "Sizning Kompaniyangiz MChJ",
+      "email_label": "Elektron pochta *",
+      "email_placeholder": "akbar@kompaniya.uz",
+      "phone_label": "Telefon",
+      "phone_placeholder": "+998 (90) 000-00-00",
+      "box_type_label": "Quti turi",
+      "box_type_placeholder": "Tur tanlang…",
+      "box_types": [
+        "Oddiy quti (RSC)",
+        "Nostandart qutular",
+        "Ikki qavatli og'ir yuklar uchun (BD)",
+        "Individual printli qutular"
+      ],
+      "quantity_label": "Taxminiy miqdor *",
+      "quantity_placeholder": "masalan, 5 000 dona/oy",
+      "dimensions_label": "Quti o'lchamlari (U × K × B)",
+      "dimensions_placeholder": "masalan, 30 × 20 × 15 sm",
+      "message_label": "Qo'shimcha ma'lumot",
+      "message_placeholder": "Flut turi, bosim talablari, maxsus qoplamalar, yetkazib berish joyi…",
+      "submit": "Narx so'rovini yuborish"
+    },
+    "success": {
+      "title": "So'rov qabul qilindi!",
+      "description": "Rahmat! Savdo bo'limimiz talablaringizni ko'rib chiqib, bir ish kuni ichida siz bilan bog'lanadi.",
+      "back": "Yana so'rov yuborish"
+    },
+    "validation": {
+      "name_required": "Ism majburiy",
+      "email_required": "Elektron pochta majburiy",
+      "email_invalid": "To'g'ri elektron pochta kiriting",
+      "quantity_required": "Taxminiy miqdorni kiriting"
+    }
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "quote": "Get a Quote"
+  },
+  "hero": {
+    "badge": "Trusted Manufacturer Since 2025",
+    "title_before": "Packaging That",
+    "title_highlight": "Protects",
+    "title_after": "What Matters",
+    "description": "Karton Works Factory manufactures high-strength corrugated boxes and custom packaging for businesses. Based in Urgench, Khorezm. Built to spec. Delivered on time.",
+    "cta_primary": "Request a Quote",
+    "cta_secondary": "View Products",
+    "stats": {
+      "leadtime_value": "5–7",
+      "leadtime_label": "Day Lead Time",
+      "clients_value": "500+",
+      "clients_label": "Clients Served",
+      "boxes_value": "10M+",
+      "boxes_label": "Boxes Produced"
+    }
+  },
+  "products": {
+    "label": "What We Make",
+    "title": "Our Product Range",
+    "subtitle": "From standard shipping boxes to fully custom-printed packaging — we produce every style with consistent quality.",
+    "cta": "Request a Custom Quote",
+    "items": [
+      {
+        "name": "Regular Slotted Container (RSC)",
+        "description": "The industry standard for shipping and storage. Uniform flaps meet at the center for efficient material use and maximum stacking strength.",
+        "tags": ["Shipping", "Storage", "Standard"]
+      },
+      {
+        "name": "Die-Cut Custom Boxes",
+        "description": "Precision die-cut to your exact specifications. Perfect for retail packaging, product inserts, and unique shapes that standard boxes cannot achieve.",
+        "tags": ["Custom Shape", "Retail", "Branding"]
+      },
+      {
+        "name": "Double-Wall Heavy-Duty",
+        "description": "Two layers of fluted medium between three liners provide exceptional crush resistance. Ideal for heavy machinery parts, appliances, and industrial goods.",
+        "tags": ["Heavy-Duty", "Industrial", "Export"]
+      },
+      {
+        "name": "Telescoping Boxes",
+        "description": "A two-piece design with a separate lid that slides over the base, adjustable in depth. Great for artwork, flat items, and products with variable heights.",
+        "tags": ["Adjustable", "Lid & Base", "Artwork"]
+      },
+      {
+        "name": "Partitioned / Divider Boxes",
+        "description": "Internal dividers keep items separated and protected from each other. Ideal for bottles, glassware, electronics, and fragile multi-unit shipments.",
+        "tags": ["Fragile Goods", "Glassware", "Electronics"]
+      },
+      {
+        "name": "Custom Printed Boxes",
+        "description": "Full-color flexographic printing directly on corrugated. Turn your box into a brand touchpoint with logos, product images, and marketing messages.",
+        "tags": ["Branding", "Full Color", "Marketing"]
+      }
+    ]
+  },
+  "about": {
+    "label": "Who We Are",
+    "title": "Your Trusted Corrugated Box Partner",
+    "p1": "<b>Karton Works Factory</b> is a corrugated packaging manufacturer based in Urgench, Khorezm. We supply businesses across Uzbekistan with high-quality corrugated boxes made to your exact specifications.",
+    "p2": "Our corrugating lines run B and D flutes and BD Double-Wall, enabling us to match the right structure to every product's weight, fragility, and transit requirements. N-flute production is coming soon. Every order is reviewed by our packaging engineers before production begins.",
+    "cta": "Talk to Our Team",
+    "values": [
+      {
+        "title": "Certified Quality",
+        "description": "We ensure every batch meets exact strength and dimensional tolerances."
+      },
+      {
+        "title": "Full Customization",
+        "description": "Any size, wall thickness, or flute type. We produce to your exact drawings or sample."
+      },
+      {
+        "title": "Eco-Friendly Materials",
+        "description": "We source recycled paper, keeping our production circular and environmentally responsible."
+      },
+      {
+        "title": "Fast Turnaround",
+        "description": "Standard orders fulfilled in 5–7 business days."
+      }
+    ],
+    "flutes": [
+      { "type": "B-Flute", "use": "Retail & Lightweight Packaging" },
+      { "type": "D-Flute", "use": "General Shipping & Storage" },
+      { "type": "BD Double-Wall", "use": "Heavy-Duty & Export" },
+      { "type": "N-Flute", "use": "Coming Soon" }
+    ]
+  },
+  "contact": {
+    "label": "Get in Touch",
+    "title": "Request a Free Quote",
+    "subtitle": "Tell us about your packaging needs and we'll get back to you within one business day.",
+    "info": {
+      "phone_label": "Phone",
+      "email_label": "Email",
+      "address_label": "Address",
+      "hours_label": "Business Hours",
+      "hours_value": "Mon – Sat, 9:00 AM – 6:00 PM"
+    },
+    "min_order": {
+      "title": "Minimum Order",
+      "text": "Minimum order is <b>2,000 boxes</b> for nearby regions (e.g. Bukhara) and <b>5,000 boxes</b> for other regions."
+    },
+    "form": {
+      "name_label": "Full Name *",
+      "name_placeholder": "John Smith",
+      "company_label": "Company",
+      "company_placeholder": "Your Company Ltd.",
+      "email_label": "Email *",
+      "email_placeholder": "john@company.com",
+      "phone_label": "Phone",
+      "phone_placeholder": "+1 (555) 000-0000",
+      "box_type_label": "Box Type",
+      "box_type_placeholder": "Select a type…",
+      "box_types": [
+        "Regular Slotted Container (RSC)",
+        "Die-Cut Custom Box",
+        "Double-Wall Heavy-Duty (BD)",
+        "Custom Printed Box"
+      ],
+      "quantity_label": "Estimated Quantity *",
+      "quantity_placeholder": "e.g. 5,000 units/month",
+      "dimensions_label": "Box Dimensions (L × W × H)",
+      "dimensions_placeholder": "e.g. 30 × 20 × 15 cm",
+      "message_label": "Additional Details",
+      "message_placeholder": "Flute type, print requirements, special coatings, delivery location…",
+      "submit": "Send Quote Request"
+    },
+    "success": {
+      "title": "Quote Request Received!",
+      "description": "Thank you! Our sales team will review your requirements and contact you within one business day.",
+      "back": "Submit Another Request"
+    },
+    "validation": {
+      "name_required": "Name is required",
+      "email_required": "Email is required",
+      "email_invalid": "Enter a valid email",
+      "quantity_required": "Please enter an estimated quantity"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

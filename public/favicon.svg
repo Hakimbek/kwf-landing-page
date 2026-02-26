@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#1e3a6e"/>
+  <path d="M12 22L32 14L52 22V42L32 50L12 42V22Z" stroke="#c8902b" stroke-width="3" fill="none"/>
+  <path d="M32 14V50M12 22L52 22M12 42L52 42" stroke="#c8902b" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="32" y="36" font-family="Montserrat,sans-serif" font-weight="800" font-size="10" fill="#ffffff" text-anchor="middle">KWF</text>
+</svg>
